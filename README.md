@@ -146,7 +146,7 @@ CGPA: 8.2
 Nagpur, Maharashtra, India
 
 - Email: riddhisontakke82@gmail.com
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/riddhi-sontakke-a184a734a
 - GitHub: https://github.com/riddhi-sontakke
 
 
