@@ -1,0 +1,41 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C1119"/>
+      <stop offset="60%" stop-color="#172638"/>
+      <stop offset="100%" stop-color="#3B3533"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A99583"/>
+      <stop offset="100%" stop-color="#7189A5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="14" fill="url(#background)"/>
+
+  <circle cx="1050" cy="70" r="220" fill="#A99583" opacity="0.07"/>
+  <circle cx="1120" cy="290" r="180" fill="#7189A5" opacity="0.08"/>
+
+  <path d="M0 265 C300 220 520 300 800 250 S1080 230 1200 250"
+        fill="none" stroke="url(#accent)" stroke-width="1.2" opacity="0.45"/>
+
+  <text x="75" y="90" fill="#B9A895"
+        font-family="Arial, sans-serif" font-size="17"
+        letter-spacing="5">ARTIFICIAL INTELLIGENCE</text>
+
+  <text x="72" y="160" fill="#F1F0EC"
+        font-family="Arial, sans-serif" font-size="57"
+        font-weight="600">Riddhi Sontakke</text>
+
+  <text x="76" y="207" fill="#D0D5DD"
+        font-family="Arial, sans-serif" font-size="23"
+        letter-spacing="1.5">AI &amp; MACHINE LEARNING</text>
+
+  <text x="76" y="250" fill="#B9A895"
+        font-family="Arial, sans-serif" font-size="15"
+        letter-spacing="2.5">PYTHON  /  DATA SCIENCE  /  DEEP LEARNING</text>
+
+  <rect x="76" y="275" width="105" height="3" rx="1.5"
+        fill="#B9A895"/>
+</svg>
